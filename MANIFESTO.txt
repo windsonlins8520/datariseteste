@@ -1,0 +1,5 @@
+Data sanitizada para teste do Império City
+- Removido: rghw_hall.IDE e rghw_hall.IPL
+- Removido: recursos de áudio bc_halloween
+- Removido: 352 linhas gui_trees de files/data/maps/cl1/2lnd_props.IPL
+- Arquivo de dados: game-data-sem-halloween-sem-arvores.zip (asset da release)
